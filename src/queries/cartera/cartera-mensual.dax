@@ -1,0 +1,7 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'DimCalendario'[Inicio Mes],
+    /*__FILTER_ARGUMENTS__*/"Casos asignados", [Casos Asignados],
+    "% recuperado", [% Recuperado Casos Cierre]
+)
+ORDER BY 'DimCalendario'[Inicio Mes]

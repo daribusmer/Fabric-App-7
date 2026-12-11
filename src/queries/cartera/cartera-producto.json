@@ -1,0 +1,17 @@
+{
+  "mark": { "type": "bar", "cornerRadiusEnd": 3 },
+  "encoding": {
+    "x": { "field": "CasosAsignados", "type": "quantitative", "title": "Casos asignados" },
+    "y": { "field": "Producto", "type": "nominal", "title": null, "sort": "-x" },
+    "tooltip": [
+      { "field": "Producto", "type": "nominal", "title": "Producto" },
+      { "field": "CasosAsignados", "type": "quantitative", "title": "Casos", "format": "#,0" },
+      {
+        "field": "PorcentajeRecuperado",
+        "type": "quantitative",
+        "title": "% recuperado",
+        "format": "0.0%"
+      }
+    ]
+  }
+}

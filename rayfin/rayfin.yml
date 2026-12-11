@@ -18,3 +18,14 @@ services:
     folder: dist
     buildCommand: npm run build:fabric
     indexDocument: index.html
+connectors:
+  - name: casafacil
+    type: fabric-semanticmodel
+    config:
+      workspaceId: 9f14ba54-8422-44a6-9d71-f36428fd5ea1
+      itemId: 24a9e356-cd24-44ea-a0ba-8539b13c578e
+    auth:
+      type: delegated
+    version: "1"
+    operations:
+      - name: executeQuery

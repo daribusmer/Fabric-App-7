@@ -1,0 +1,21 @@
+{
+  "mark": { "type": "line", "point": true },
+  "encoding": {
+    "x": { "field": "Mes", "type": "temporal", "title": "Mes" },
+    "y": {
+      "field": "PorcentajeRecuperado",
+      "type": "quantitative",
+      "title": "% recuperado",
+      "axis": { "format": "0%" }
+    },
+    "tooltip": [
+      { "field": "Mes", "type": "temporal", "title": "Mes", "format": "%b %Y" },
+      {
+        "field": "PorcentajeRecuperado",
+        "type": "quantitative",
+        "title": "% recuperado",
+        "format": "0.0%"
+      }
+    ]
+  }
+}

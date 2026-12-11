@@ -1,0 +1,8 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'DimProducto'[PRODUCTO],
+    'DimProducto'[Orden Producto],
+    /*__FILTER_ARGUMENTS__*/"Casos asignados", [Casos Asignados],
+    "% recuperado", [% Recuperado Casos]
+)
+ORDER BY 'DimProducto'[Orden Producto]

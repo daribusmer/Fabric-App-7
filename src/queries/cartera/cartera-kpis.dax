@@ -1,0 +1,10 @@
+EVALUATE
+CALCULATETABLE(
+    ROW(
+        "Fecha", [Fecha Corte],
+        "Casos asignados", [Casos Asignados],
+        "Casos recuperados", [Casos Recuperados],
+        "% recuperado", [% Recuperado Casos],
+        "Saldo asignado", [Saldo Asignado]
+    )/*__FILTER_ARGUMENTS__*/
+)

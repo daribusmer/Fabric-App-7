@@ -30,13 +30,22 @@ export type SemanticModelConnectors = TypedConnectorsApi<Record<string, FabricSe
 // line above; the CLI will then print the required wiring instead of
 // rewriting it.
 
+import { fabricSemanticModel } from '@microsoft/rayfin-connector-fabric-semanticmodel';
 import type {
-  ConnectorConfig,
+  ConnectorConfigs,
   ConnectorsRuntime,
 } from '@microsoft/rayfin-connectors';
 
-export type AppConnectorsSchema = Record<string, never>;
+import { connectorConfig as casafacilConfig, type CasafacilSchema as casafacilSchema } from '../../rayfin/connectors/casafacil/schema';
 
-export const connectorConfigs: Record<string, ConnectorConfig> = {};
+export type AppConnectorsSchema = {
+  'casafacil': casafacilSchema;
+};
 
-export const connectorRuntimes: ConnectorsRuntime = {};
+export const connectorConfigs = {
+  'casafacil': casafacilConfig,
+} satisfies ConnectorConfigs<AppConnectorsSchema>;
+
+export const connectorRuntimes: ConnectorsRuntime = {
+  'casafacil': fabricSemanticModel(),
+};
